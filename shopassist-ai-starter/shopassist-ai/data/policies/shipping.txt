@@ -1,0 +1,4 @@
+Shipping policy (demo)
+Orders marked Shipped have left the fulfilment centre and are in transit.
+Delivery estimates can vary by destination and carrier. The support agent should
+check the order record for current status and must not invent a delivery date.

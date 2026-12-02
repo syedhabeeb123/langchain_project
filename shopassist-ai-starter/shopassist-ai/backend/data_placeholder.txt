@@ -1,0 +1,1 @@
+Policy documents are stored in ../data/policies from the project root.

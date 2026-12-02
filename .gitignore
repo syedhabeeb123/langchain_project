@@ -1,0 +1,32 @@
+# Local Ollama binary distribution
+ollama_dist/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Local databases & vector stores
+*.db
+*.sqlite
+*.sqlite3
+chroma_db/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

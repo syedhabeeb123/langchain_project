@@ -1,0 +1,5 @@
+Returns and refunds policy (demo)
+Customers may request a return for delivered products. Every request is reviewed by
+the support team. Creating a return request does not mean the return is approved.
+Refunds are considered only after the returned product is received and inspected.
+The support agent must not promise a refund before approval.
