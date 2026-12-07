@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 from dotenv import load_dotenv
 
-# Load values from backend/.env when present.
+# Load values from backend/.env when present
 load_dotenv()
 
 BASE_DIR = Path(__file__).resolve().parents[1]
